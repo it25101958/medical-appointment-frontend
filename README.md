@@ -49,8 +49,8 @@ The frontend calls the backend from Next.js server actions and stores the authen
 | --- | --- | --- |
 | Language | TypeScript | Java 25 |
 | Framework | Next.js 16 (App Router), React 19 | Spring Boot 4.0.4 |
-| Styling/UI | Tailwind CSS 4, Radix UI, shadcn/ui | - |
-| Validation | Zod, TanStack Form | Jakarta Bean Validation |
+| Styling/UI | Tailwind CSS 4|
+| Validation | Zod| Jakarta Bean Validation |
 | Persistence | - | Spring Data JPA, Hibernate |
 | Database | - | MySQL |
 | Security | HTTP-only auth cookie | Spring Security, JWT, BCrypt |
